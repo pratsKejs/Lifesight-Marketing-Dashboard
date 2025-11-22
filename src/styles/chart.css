@@ -1,0 +1,53 @@
+.chart-section {
+  margin: 30px 0;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.chart-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 24px 30px;
+  color: white;
+}
+
+.chart-title {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: white;
+}
+
+.chart-subtitle {
+  margin: 8px 0 0 0;
+  font-size: 0.95rem;
+  opacity: 0.95;
+  font-weight: 400;
+}
+
+.chart-wrapper {
+  padding: 30px;
+  min-height: 500px;
+  background: white;
+}
+
+@media (max-width: 768px) {
+  .chart-header {
+    padding: 20px;
+  }
+  
+  .chart-title {
+    font-size: 1.5rem;
+  }
+  
+  .chart-subtitle {
+    font-size: 0.85rem;
+  }
+  
+  .chart-wrapper {
+    padding: 20px;
+    min-height: 400px;
+  }
+}

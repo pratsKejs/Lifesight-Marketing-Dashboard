@@ -1,0 +1,21 @@
+/**
+ * Application Entry Point
+ * 
+ * This file initializes the React application and renders
+ * the root App component into the DOM.
+ */
+
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import App from "./App.jsx";
+
+// Get the root DOM element
+const rootElement = document.getElementById("root");
+
+// Create React root and render the app
+createRoot(rootElement).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+);

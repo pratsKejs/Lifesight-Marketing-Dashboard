@@ -1,0 +1,155 @@
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin: 20px 0;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background: white;
+}
+
+.marketing-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table-header {
+  background-color: #f5f5f5;
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.table-header.sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s;
+}
+
+.table-header.sortable:hover {
+  background-color: #e8e8e8;
+}
+
+.filter-header {
+  padding: 8px 16px;
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sortable-label {
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s;
+  font-weight: 600;
+  color: #333;
+}
+
+.sortable-label:hover {
+  color: #667eea;
+}
+
+.column-filter {
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 12px;
+  background-color: white;
+  cursor: pointer;
+  transition: border-color 0.2s;
+  width: 100%;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 10 10'%3E%3Cpath fill='%23333' d='M5 7L1 3h8z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 6px center;
+  padding-right: 24px;
+}
+
+.column-filter:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.15);
+}
+
+.column-filter:hover {
+  border-color: #999;
+}
+
+.table-cell {
+  padding: 10px 16px;
+  border-bottom: 1px solid #eee;
+  color: #555;
+}
+
+.region-row {
+  background-color: #f0f4ff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.region-row:hover {
+  background-color: #e0e9ff;
+}
+
+.region-cell {
+  font-size: 15px;
+  color: #667eea;
+}
+
+.expand-icon {
+  display: inline-block;
+  width: 20px;
+  margin-right: 8px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.table-row {
+  transition: background-color 0.1s;
+}
+
+.table-row.even {
+  background-color: #fafafa;
+}
+
+.table-row.odd {
+  background-color: #ffffff;
+}
+
+.table-row:hover {
+  background-color: #f0f0f0;
+}
+
+.channel-cell {
+  padding-left: 32px;
+  color: #666;
+  font-weight: 500;
+}
+
+.empty-message {
+  padding: 40px 20px;
+  text-align: center;
+  color: #666;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .table-container {
+    font-size: 12px;
+  }
+  
+  .table-header,
+  .table-cell {
+    padding: 8px 12px;
+  }
+}
+
